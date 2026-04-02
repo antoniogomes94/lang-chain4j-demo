@@ -1,0 +1,61 @@
+Antonio Gomes
+Rua Carlos Palazzi Nº 285 · Bragança Paulista, São Paulo 12926-530 · (11) 9 9833-4295 · antoniogomes313@outlook.com
+Olá! Meu nome é Antonio Gomes. Eu tenho 32 anos, sou pós graduado em Gestão Estrategica da Tecnologia da Informação e Graduado em Análise e desenvolvimento de Sistemas. Trabalho com desenvolvimento de software com a plataforma .NET a 5 anos.
+
+
+Experiência Profissional
+.NET Senior Systems Engineer
+Minsait
+Trabalho alocado no Itaú Unibanco no time de Sustentação e Inovação da área de seguros.
+Desenvolvo novos módulos personalizados e fiz alterações em módulos já existentes nos diversos sistema.
+Desenvolvimento de Sistemas Web, Robos e APIs.
+Principais tecnologias: C#, .Net Framework, .Net Core, ASP.NET MVC, ASP.NET Core, SQL Server, Git, Azure DevOps
+Maio 2022 - Presente
+.NET Full Stack Developer
+Magna Sistemas
+Trabalho alocado na Secretaria da Educação do Estado de São Paulo.
+Desenvolvo novos módulos personalizados e fiz alterações em módulos já existentes nos diversos sistema.
+Reuniões com clientes para análise de requisitos.
+Ministro treinamentos para os clientes sobre as funcionalidades desenvolvidas.
+Desenvolvimento de Sistemas Web, APIs.
+Principais tecnologias: C#, .Net Framework, .Net Core, ASP.NET MVC, ASP.NET Core, SQL Server, Dapper, Git, Azure DevOps
+Setembro 2021 - Maio 2022
+.NET Developer
+G&P Projetos e Sistemas
+Trabalho alocado na Secretaria da Educação do Estado de São Paulo.
+Desenvolvo novos módulos personalizados e fiz alterações em módulos já existentes nos diversos sistema.
+Reuniões com clientes para análise de requisitos.
+Ministro treinamentos para os clientes sobre as funcionalidades desenvolvidas.
+Desenvolvimento de Sistemas Web, APIs.
+Principais tecnologias: C#, .Net Framework, .Net Core, ASP.NET MVC, ASP.NET Core, SQL Server, Dapper, Git, Azure DevOps
+Fevereiro 2020 - Setembro 2021
+.NET Developer
+Evolução Sistemas
+Desenvolvi novos módulos personalizados e fiz alterações em módulos já existentes no sistema.
+Implantei sistemas remotamente e presencialmente.
+Suporte Técnico a diversos clientes, remotamente e presencialmente.
+Reuniões com clientes para análise de requisitos.
+Ministrei treinamentos para os usuários dos sistemas.
+Desenvolvimento para Desktops, Web e Mobile
+Trabalho alocado no Banco Itau.
+Principais tecnologias: C#, Windows Forms, ASP.NET Core, Entity Framework Core, Crystal Reports, Firebird, MySQL
+Fevereiro 2017 - Janeiro 2020
+Suporte Técnico TI
+Grupo Ontec
+Experiência com suporte ao cliente presencialmente e remotamente.
+Participei de vários projetos de redes e telefonia incluindo cabeamento da infraestrutura física.
+Participei do projeto de automação do condomínio Vila América incluindo monitoramento, automação de portão, comunicação interna por voz e vídeo via IP.
+Março 2015 - Maio 2017
+Formação Acadêmica
+Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP)
+Especialização
+Pós-Graduação Lato Sensu em Gestão Estratégica de Tecnologia da Informação
+Projeto de conclusão de curso publicado na Revista do Instituto Brasileiro de Segurança Pública (RIBSP).
+
+2013 - 2015
+Unifaat
+Graduação
+Análise e Desenvolvimento de Sistemas
+Ganhador de bolsa de estudos integral por meio do Prouni.
+
+2018 - 2019
