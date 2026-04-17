@@ -2,6 +2,7 @@ package br.com.isiflix.ai.langchaindemo.web.controller;
 
 import br.com.isiflix.ai.langchaindemo.application.dto.MyMessage;
 import br.com.isiflix.ai.langchaindemo.application.prompt.MyStructuredPrompt;
+import br.com.isiflix.ai.langchaindemo.application.prompt.SentimentPrompt;
 import dev.langchain4j.model.chat.ChatLanguageModel;
 import dev.langchain4j.model.image.ImageModel;
 import dev.langchain4j.model.input.Prompt;
@@ -92,6 +93,14 @@ public class OpenAIController {
         rcPrompt.prato = "assado";
         Prompt prompt = StructuredPromptProcessor.toPrompt(rcPrompt);
         return model.generate(prompt.text());
+    }
+
+    @PostMapping("/chat/sentimentos")
+    public String analisarSentimentosOpenAI(@RequestBody MyMessage myMessage) {
+        PromptTemplate template = PromptTemplate.from(SentimentPrompt.TEMPLATE);
+        Map<String, Object> vars = new HashMap<>();
+        vars.put("descricao", myMessage.message());
+        return model.generate(template.apply(vars).text());
     }
 
     @PostMapping("/image")
